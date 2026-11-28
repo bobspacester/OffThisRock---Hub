@@ -29,3 +29,6 @@ Every asset in the TERA open ecosystem is grounded in real thermodynamics and or
 * **Protected Refinery Core / "The Black Box" (U.S. Persons Only):** The internal thermodynamic architecture, thermal-hydraulic simulations, and detailed engineering schematics of the TERA lunar refinery are proprietary, protected under a U.S. Provisional Patent, and **not hosted on GitHub**. Access to the protected core is managed strictly offline under NDA and is restricted to **U.S. Persons** (U.S. citizens, lawful permanent residents, and protected individuals under U.S. export law).
 
 * **Contributor Rule:** Do not post or upload proprietary, ITAR-, or EAR-controlled technical data to GitHub Issues, Discussions, or Pull Requests.
+
+[![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg)](
+https://www.paypal.com/donate/?business=7TNDQYUUEC4HJ&no_recurring=0&item_name=Support+for+OffThisRock.space+on+GitHib+and+the+%40offthisrock+YouTube+channel+&currency_code=USD)
