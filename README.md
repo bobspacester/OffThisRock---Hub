@@ -20,3 +20,12 @@ Every asset in the TERA open ecosystem is grounded in real thermodynamics and or
 * **Discussions:** Head over to the **Discussions** tab above to introduce yourself, audit the math, or jump into a lane.
 * **YouTube:** [@OffThisRock](https://youtube.com/@OffThisRock)
 * **Contact:** offthisrockhq@gmail.com
+## Open-Core Boundaries, IP & Export Notice
+
+**OffThisRock** operates on an **Open-Core** model with a strict separation between our public community ecosystem and our proprietary hardware core:
+
+* **Public Open-Core (Open Worldwide):** Everything hosted in this repository—including orbital mechanics, cislunar logistics math, conceptual fleet architectures, 3D-printable STL models, and worldbuilding—is public, fundamental engineering and creative work. International contributors, makers, and researchers are welcome to fork, build, and participate in Discussions.
+
+* **Protected Refinery Core / "The Black Box" (U.S. Persons Only):** The internal thermodynamic architecture, thermal-hydraulic simulations, and detailed engineering schematics of the TERA lunar refinery are proprietary, protected under a U.S. Provisional Patent, and **not hosted on GitHub**. Access to the protected core is managed strictly offline under NDA and is restricted to **U.S. Persons** (U.S. citizens, lawful permanent residents, and protected individuals under U.S. export law).
+
+* **Contributor Rule:** Do not post or upload proprietary, ITAR-, or EAR-controlled technical data to GitHub Issues, Discussions, or Pull Requests.
