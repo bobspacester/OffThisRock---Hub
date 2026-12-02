@@ -1,6 +1,16 @@
 # OffThisRock---Hub
 An Open-Core Space Program: math-first Starship V4 lunar logistics where every asset is built to jump from sci-fi to fact.
 
+## Watch the Presentation
+
+[![OffThisRock: Cislunar Industrial Architecture & Supply Chain](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID)
+
+**OffThisRock: Building a Cislunar Industrial Architecture & Supply Chain**
+
+An overview of the OffThisRock open-core architecture—how to move past one-off flags-and-footprints missions and establish a continuous lunar industrial supply chain on the nearside mid-latitudes. Covers **Building One**, the **Process Platform**, shade-first thermal management, and how engineers, 3D modelers, and students can get involved.
+
+👉 **[Watch on YouTube](https://youtu.be/g3DYjj9VcOE)**
+
 # OffThisRock — Open-Core Space Program - Rigorous Math and Logistice
 
 **Math-first hard SF & Starship V4 lunar logistics.**  
