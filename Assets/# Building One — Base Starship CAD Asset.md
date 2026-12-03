@@ -1,6 +1,6 @@
 # Building One — Base Starship CAD Asset (`.step`)
 
-**File:** `Starship_V4.step`  
+**File:** `starship_V4.step`  
 **Source:** Exported from Autodesk Fusion 360  
 **Purpose:** Dimensionally accurate starting geometry for hard-science 3D renders, lighting studies, and rigging mockups of **Building One**.
 
