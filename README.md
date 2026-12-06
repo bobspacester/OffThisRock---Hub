@@ -1,6 +1,14 @@
 # OffThisRock---Hub
 An Open-Core Space Program: math-first Starship V4 lunar logistics where every asset is built to jump from sci-fi to fact.
 
+## Repository Map
+
+| Section | What You'll Find Here |
+| :--- | :--- |
+| **[`Docs/`](./Docs/)** | Public architecture notes, operational logic, site geometry, and cislunar logistics concepts. Start with the [Documentation Index](./Docs/README.md). |
+| **[`Assets/`](./Assets/)** | Engineering massing models (`.step` / `.zip`) and [CAD Export Standards](./Assets/README.md) (metric, Z-up, upright Starship convention) for 3D artists and renderers. |
+| **[Discussions](https://github.com/bobspacester/OffThisRock---Hub/discussions)** | Active design threads, 3D modeling recruitment, and community feedback. |
+
 ## Watch the Presentation
 
 [![OffThisRock: Cislunar Industrial Architecture & Supply Chain](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID)
