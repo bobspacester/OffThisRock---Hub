@@ -1,0 +1,5 @@
+**ECLSS (Environmental Control and Life Support System)** is sized to sustain 12 crew on an extended basis and operates with four crew on a nominal 45 day mission. The ship is designed to shrug off the lunar night. The crew cabin is water shielded and the entire operation is geared towards creating a safe haven anywhere at lower latitudes.
+
+The crew's mission for the night is to stay happy and healthy and get ready to go out in the morning and get things unstuck. That's their mission during the day: keep it running and get it unstuck as required.
+
+This is a construction crew. They deserve a hot tub, so we build in a hot tub. After landing near Hour Zero, they work overlapping 8 hour shifts monitoring the progress of the automated construction. If the automation works perfectly they never have to go outside. A perfect mission means no footprints, even on the deck. Space suits stay clean; if regolith has to be traversed, mitigating measures are called for e.g. tarps and extra bunny suits.
