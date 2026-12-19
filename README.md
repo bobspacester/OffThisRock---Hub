@@ -7,6 +7,7 @@ An Open-Core Space Program: math-first Starship V4 lunar logistics where every a
 | :--- | :--- |
 | **[`Docs/`](./Docs/)** | Public architecture notes, operational logic, site geometry, and cislunar logistics concepts. Start with the [Documentation Index](./Docs/README.md). |
 | **[`Assets/`](./Assets/)** | Engineering massing models (`.step` / `.zip`) and [CAD Export Standards](./Assets/README.md) (metric, Z-up, upright Starship convention) for 3D artists and renderers. |
+| **[`TASKS.md`](./TASKS.md)** | Open work packages (starting with Bubba) (`PKG-01`–`PKG-07`) across CAD, thermal, structural, rendering, and still-annotation graphics. Comment in [Issues](https://github.com/bobspacester/OffThisRock---Hub/issues) to claim one. |
 | **[Discussions](https://github.com/bobspacester/OffThisRock---Hub/discussions)** | Active design threads, 3D modeling recruitment, and community feedback. |
 
 ## Watch the Presentation
@@ -19,7 +20,7 @@ An overview of the OffThisRock open-core architecture—how to move past one-off
 
 👉 **[Watch on YouTube](https://youtu.be/g3DYjj9VcOE)**
 
-# OffThisRock — Open-Core Space Program - Rigorous Math and Logistice
+# OffThisRock — Open-Core Space Program - Rigorous Math and Logistics
 
 **Math-first hard SF & Starship V4 lunar logistics.**  
 Every asset in the TERA open ecosystem is grounded in real thermodynamics and orbital mechanics—built to cross over from sci-fi to physical fact.
