@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache, bytecode & temporary test/tool files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# VS Code local workspace settings (machine paths, interpreter selection)
+.vscode/
+
+# Windows Explorer metadata
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# Local secrets & environment variables
+.env
+.env.*
+
+# FreeCAD auto-backup files
+*.FCBak
+*.FCStd1
+
+# Optional: uncomment if you ever park draft video renders inside the repo folder
+# (Left commented out so contributors can still attach short animation loops for PKG-06)
+# *.mp4
